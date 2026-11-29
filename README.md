@@ -1,4 +1,4 @@
-# Advent Of Code 2025
+# Advent Of Code 2026
 
 Repo for the [Advent of Code](https://adventofcode.com/2026) event for 2026.
 
