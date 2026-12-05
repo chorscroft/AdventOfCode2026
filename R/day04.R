@@ -27,7 +27,6 @@ for (i in 1:nrow(data)){
     }
   }
   result<-result+k
-  print.default(k)
 }
 
 result
